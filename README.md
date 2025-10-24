@@ -53,7 +53,7 @@ Financial Advisor (Vertex AI Agent Engine)
 | **Lab 5** | Deploy to Vertex AI               | 30 min   | Agent Engine, Vertex AI services, A2A endpoints |
 | **Lab 6** | Test Production                   | 20 min   | Production testing, monitoring, debugging |
 | **Lab 7** | Deploy to Gemini Enterprise       | 20 min   | **Option A** - Enterprise deployment (placeholder) |
-| **Lab 8** | Build UI with AG-UI (Alternative) | 40 min   | **Option B** - Custom UI on Cloud Run (optional) |
+| **Lab 8** | Custom AG-UI on Cloud Run         | 30 min   | **Option B** - Custom UI with A2A protocol (placeholder) |
 
 **Total Time:** 3.5-4 hours (choose either Lab 7 OR Lab 8)
 
@@ -137,7 +137,9 @@ vertexai-agent-builder-course/
 │   ├── bear_agent/
 │   ├── bull_agent/
 │   └── financial_advisor_agent/
-└── lab7/                          # Gemini Enterprise (placeholder)
+├── lab7/                          # Gemini Enterprise (placeholder)
+│   └── README.md
+└── lab8/                          # Custom AG-UI on Cloud Run (placeholder)
     └── README.md
 ```
 
