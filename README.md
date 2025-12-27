@@ -95,7 +95,13 @@ Each lab folder contains a detailed README with step-by-step instructions.
    # Edit .env with your GCP project details
    ```
 
-4. Start with Lab 1
+4. Verify setup
+
+   ```bash
+   python verify_setup.py
+   ```
+
+5. Start with Lab 1
    ```bash
    cd lab1
    cat README.md
@@ -175,41 +181,10 @@ By completing this workshop, you'll learn to:
 - **Option B**: Build custom chat UIs with AG-UI on Cloud Run
 - Follow Python best practices (Zen of Python)
 
+## Contributing
+
+This project is meant to inspire. Feel free to fork and create your own version as well as share your production implementations.
+
 ## License
 
-Apache 2.0 License
-
-## Development Commands
-
-```bash
-# Install dependencies
-uv sync
-
-# Verify setup
-python verify_setup.py
-
-# Format code
-uv run black .
-
-# Lint
-uv run ruff check .
-
-# Start local A2A servers (Lab 4+)
-cd lab4
-python start_servers.py
-
-# Deploy agents (Lab 5+)
-cd lab5
-python bear_agent/deploy.py
-python bull_agent/deploy.py
-```
-
-## Support
-
-- Check each lab's README for detailed instructions
-- Review `config.py` for configuration settings
-- Open an issue for bugs or questions
-
----
-
-Ready to build multi-agent systems? Start with [Lab 1](lab1/README.md)
+This project is licensed under the Apache 2.0 License.
