@@ -1,8 +1,10 @@
+<mark style="background-color: #e1e100">_This is a personal project by Ivan Nardini to explore how to build and deploy a simple multi-agents system with Vertex AI Agent Builder stack._</mark>
+
+<mark style="background-color: #e1e100">_This repository is not a Google product. And it is not officially support._</mark>
+
 # GCP Agent Stack Workshop
 
 **Build and deploy multi-agent systems on Google Cloud with Vertex AI, ADK, MCP, A2A, and Gemini Enterprise**
-
-_This is not an official Google product_
 
 A hands-on workshop teaching developers how to build, test, and deploy production-ready AI agent systems using Google Cloud Platform's agent development tools.
 
