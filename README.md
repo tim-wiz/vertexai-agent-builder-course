@@ -2,6 +2,8 @@
 
 **Build and deploy multi-agent systems on Google Cloud with Vertex AI, ADK, MCP, A2A, and Gemini Enterprise**
 
+_This is not an official Google product_
+
 A hands-on workshop teaching developers how to build, test, and deploy production-ready AI agent systems using Google Cloud Platform's agent development tools.
 
 ## What You'll Build
@@ -43,17 +45,17 @@ Financial Advisor (Vertex AI Agent Engine)
 
 ## Workshop Labs
 
-| Lab       | Title                             | Duration | Topics                                 |
-| --------- | --------------------------------- | -------- | -------------------------------------- |
-| **Lab 0** | Environment Setup                 | 15 min   | GCP setup, dependencies, configuration |
-| **Lab 1** | Gemini CLI Introduction           | 20 min   | AI-assisted coding with Gemini CLI     |
-| **Lab 2** | Build Bear and Bull Agents        | 45 min   | ADK, Gemini, agent personalities       |
-| **Lab 3** | Add MCP Tools                     | 45 min   | FastMCP, custom tools, MCPToolset      |
-| **Lab 4** | Build Multi-Agent Orchestrator    | 30 min   | A2A protocol, RemoteA2aAgent, local A2A servers |
-| **Lab 5** | Deploy to Vertex AI               | 30 min   | Agent Engine, Vertex AI services, A2A endpoints |
-| **Lab 6** | Test Production                   | 20 min   | Production testing, monitoring, debugging |
-| **Lab 7** | Deploy to Gemini Enterprise       | 20 min   | **Option A** - Enterprise deployment (placeholder) |
-| **Lab 8** | Custom AG-UI on Cloud Run         | 30 min   | **Option B** - Custom UI with A2A protocol (placeholder) |
+| Lab       | Title                          | Duration | Topics                                                   |
+| --------- | ------------------------------ | -------- | -------------------------------------------------------- |
+| **Lab 0** | Environment Setup              | 15 min   | GCP setup, dependencies, configuration                   |
+| **Lab 1** | Gemini CLI Introduction        | 20 min   | AI-assisted coding with Gemini CLI                       |
+| **Lab 2** | Build Bear and Bull Agents     | 45 min   | ADK, Gemini, agent personalities                         |
+| **Lab 3** | Add MCP Tools                  | 45 min   | FastMCP, custom tools, MCPToolset                        |
+| **Lab 4** | Build Multi-Agent Orchestrator | 30 min   | A2A protocol, RemoteA2aAgent, local A2A servers          |
+| **Lab 5** | Deploy to Vertex AI            | 30 min   | Agent Engine, Vertex AI services, A2A endpoints          |
+| **Lab 6** | Test Production                | 20 min   | Production testing, monitoring, debugging                |
+| **Lab 7** | Deploy to Gemini Enterprise    | 20 min   | **Option A** - Enterprise deployment (placeholder)       |
+| **Lab 8** | Custom AG-UI on Cloud Run      | 30 min   | **Option B** - Custom UI with A2A protocol (placeholder) |
 
 **Total Time:** 3.5-4 hours (choose either Lab 7 OR Lab 8)
 
