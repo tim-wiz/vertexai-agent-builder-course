@@ -1,2 +1,2 @@
-fastmcp>=0.1.0
+fastmcp==4.2.9
 numpy>=1.26.0
